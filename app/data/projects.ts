@@ -7,6 +7,7 @@ import ainftMinter from "@/public/ai_nft_dapp.png";
 import docCare from "@/public/doc-care.png";
 import brewHaven from "@/public/brew-haven.png";
 import decentraFiverr from "@/public/decentrafiverr.png";
+import paperCompanion from "@/public/paper-companion-library.jpg";
 
 export const projectSectionContent = {
   kicker: "Projects",
@@ -39,6 +40,30 @@ export const projectList = [
       "Live transcripts, appointment review, and explicit on-screen approval.",
       "Confirmed bookings persisted in Supabase Postgres.",
       "Emergency redirection that stops the booking flow.",
+    ],
+  },
+  {
+    id: 10,
+    tag: "top",
+    title: "Paper Companion",
+    category: "AI Education",
+    image: paperCompanion,
+    description: "A reading guide to 10 foundational AI papers.",
+    tech: [
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg",
+    ],
+    url: "https://research-paper-website-theta.vercel.app/",
+    github: "https://github.com/GauthamRVanjre/research-paper-website",
+    detailedDescription:
+      "Built a static reading companion for first-time readers using React, TypeScript, Tailwind CSS, and Vite.",
+    features: [
+      "10 curated AI paper guides grouped by difficulty.",
+      "Plain-English cards with worked examples and links to source sections.",
+      "Paper-specific glossaries and three-question quizzes with feedback.",
+      "Prepared JSON validated at build time, with no live LLM calls.",
     ],
   },
   {
