@@ -1,4 +1,5 @@
 import gadaElectronics from "@/public/gada-electronics.png";
+import askPdf from "@/public/ask-pdf-cited-answer.png";
 import eventConnect from "@/public/event-connect-home.png";
 import getFit from "@/public/getFit-Home.jpeg";
 import shadcn from "@/public/shadcn.png";
@@ -15,6 +16,30 @@ export const projectSectionContent = {
 };
 
 export const projectList = [
+  {
+    id: 11,
+    tag: "top",
+    title: "Ask PDF",
+    category: "Full Stack AI",
+    image: askPdf,
+    description:
+      "Ask questions about uploaded documents and jump from each citation to the source page.",
+    tech: [
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg",
+    ],
+    url: "https://pdf-chat-taupe.vercel.app/",
+    github: "https://github.com/GauthamRVanjre/pdf-chat",
+    detailedDescription:
+      "Built a document Q&A app with a side-by-side PDF viewer and chat. PDF.js extracts text by page, Supabase with pgvector retrieves relevant passages, and Gemini uses them to answer with citations.",
+    features: [
+      "Upload text-based PDFs, Markdown, or plain-text files without an account.",
+      "Open a citation to verify the answer on the referenced PDF page.",
+      "Get a clarification request for ambiguous questions or an insufficient-evidence response when the documents lack an answer.",
+    ],
+  },
   {
     id: 7,
     tag: "top",
